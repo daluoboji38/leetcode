@@ -1,7 +1,9 @@
 package leetCode;
 
+import leetCode.FT_DP_SW.extreme.equalKSubArrElementV2;
 import leetCode.FenwickTree.dfsTimestamp.weightedTreeShortestPath;
 import leetCode.dfs.TDArr.islandDivByK;
+import leetCode.dynamicProgramming.extremum.Arr.climbStair2;
 
 import java.util.Arrays;
 
@@ -17,12 +19,12 @@ import java.util.Arrays;
 
 class Main {
      void main(String[] args) {
-         weightedTreeShortestPath ex = new weightedTreeShortestPath();
+         climbStair2 ex = new climbStair2();
         // test ex = new test();
 
 
-        int[] res = ex.treeQueries(3,new int[][]{{1,2,2},{1,3,4}},new int[][]{{2,1},{2,3},{1,1,3,7},{2,2},{2,3}});
-        System.out.println(Arrays.toString(res));
+        int res = ex.climbStairs(4,new int[]{1,2,3,4});
+        System.out.println(res);
 
 
     }

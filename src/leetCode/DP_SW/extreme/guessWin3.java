@@ -1,4 +1,4 @@
-package leetCode.DP_SlidW.extremum;
+package leetCode.DP_SW.extreme;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
