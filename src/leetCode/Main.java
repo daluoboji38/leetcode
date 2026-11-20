@@ -4,6 +4,8 @@ import leetCode.FT_DP_SW.extreme.equalKSubArrElementV2;
 import leetCode.FenwickTree.dfsTimestamp.weightedTreeShortestPath;
 import leetCode.dfs.TDArr.islandDivByK;
 import leetCode.dynamicProgramming.extremum.Arr.climbStair2;
+import leetCode.general.String.transfer.digitSumByK;
+import leetCode.slidingWindow.extremum.MaxInSlideV2;
 
 import java.util.Arrays;
 
@@ -19,12 +21,12 @@ import java.util.Arrays;
 
 class Main {
      void main(String[] args) {
-         climbStair2 ex = new climbStair2();
+         MaxInSlideV2 ex = new MaxInSlideV2();
         // test ex = new test();
 
 
-        int res = ex.climbStairs(4,new int[]{1,2,3,4});
-        System.out.println(res);
+        int[] res = ex.maxSlidingWindow(new int[]{1,3,-1,-3,5,3,6,7},3);
+        System.out.println(Arrays.toString(res));
 
 
     }
