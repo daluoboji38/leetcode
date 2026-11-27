@@ -1,13 +1,6 @@
 package leetCode;
 
-import leetCode.FT_DP_SW.extreme.equalKSubArrElementV2;
-import leetCode.FenwickTree.dfsTimestamp.weightedTreeShortestPath;
-import leetCode.dfs.TDArr.islandDivByK;
-import leetCode.dynamicProgramming.extremum.Arr.climbStair2;
-import leetCode.general.String.transfer.digitSumByK;
-import leetCode.slidingWindow.extremum.MaxInSlideV2;
-
-import java.util.Arrays;
+import leetCode.handwritten.forwardStar.Dijkstra.KatMostConsecutiveCharShortestPathV2;
 
 
 // % 是求余运算符，而 / 才是求商运算符
@@ -21,12 +14,12 @@ import java.util.Arrays;
 
 class Main {
      void main(String[] args) {
-         MaxInSlideV2 ex = new MaxInSlideV2();
+         KatMostConsecutiveCharShortestPathV2 ex = new KatMostConsecutiveCharShortestPathV2();
         // test ex = new test();
 
 
-        int[] res = ex.maxSlidingWindow(new int[]{1,3,-1,-3,5,3,6,7},3);
-        System.out.println(Arrays.toString(res));
+        int res = ex.shortestPath(1,new int[0][],"k",1);
+        System.out.println(res);
 
 
     }
