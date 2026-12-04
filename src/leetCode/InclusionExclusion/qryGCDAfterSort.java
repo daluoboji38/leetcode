@@ -1,4 +1,4 @@
-package leetCode.MultipleInclusionExclusion;
+package leetCode.InclusionExclusion;
 
 // 查询排序后的最大公约数
 public class qryGCDAfterSort {

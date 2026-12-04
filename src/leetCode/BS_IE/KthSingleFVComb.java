@@ -1,4 +1,4 @@
-package leetCode.MultipleInclusionExclusion.MIE_BinarySearch;
+package leetCode.BS_IE;
 
 import java.util.Arrays;
 
