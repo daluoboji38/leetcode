@@ -1,4 +1,4 @@
-package leetCode.DSU.UndirectedGraph;
+package leetCode.DisjointSetUnion.UndirectedGraph;
 
 import java.util.ArrayList;
 import java.util.Arrays;

@@ -1,4 +1,4 @@
-package leetCode.DSU.TDArr;
+package leetCode.DisjointSetUnion.TDArr;
 
 import java.util.ArrayList;
 import java.util.List;
