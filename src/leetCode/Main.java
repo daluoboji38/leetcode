@@ -1,6 +1,9 @@
 package leetCode;
 
 import leetCode.handwritten.forwardStar.Dijkstra.KatMostConsecutiveCharShortestPathV2;
+import leetCode.topologicalSort.Arr.coursesTable2V2;
+
+import java.util.Arrays;
 
 
 // % 是求余运算符，而 / 才是求商运算符
@@ -14,12 +17,12 @@ import leetCode.handwritten.forwardStar.Dijkstra.KatMostConsecutiveCharShortestP
 
 class Main {
      void main(String[] args) {
-         KatMostConsecutiveCharShortestPathV2 ex = new KatMostConsecutiveCharShortestPathV2();
+         coursesTable2V2 ex = new coursesTable2V2();
         // test ex = new test();
 
 
-        int res = ex.shortestPath(1,new int[0][],"k",1);
-        System.out.println(res);
+        int[] res = ex.findOrder(2,new int[][]{{1,0}});
+        System.out.println(Arrays.toString(res));
 
 
     }

@@ -1,4 +1,4 @@
-package leetCode.DSU.UndirectedGraph;
+package leetCode.DisjointSetUnion.UndirectedGraph;
 
 // 统计完全连通分量的数量
 public class CliqueComponentCnt2 {

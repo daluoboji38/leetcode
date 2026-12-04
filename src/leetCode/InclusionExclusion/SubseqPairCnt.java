@@ -1,4 +1,4 @@
-package leetCode.MultipleInclusionExclusion;
+package leetCode.InclusionExclusion;
 
 // 最大公约数相等的子序列数量
 public class SubseqPairCnt {
