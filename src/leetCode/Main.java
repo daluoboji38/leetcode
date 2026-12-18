@@ -1,10 +1,7 @@
 package leetCode;
 
-import leetCode.general.hashMap.Boolean.charReplaceMatch;
-import leetCode.handwritten.forwardStar.Dijkstra.KatMostConsecutiveCharShortestPathV2;
-import leetCode.topologicalSort.Arr.coursesTable2V2;
-
-import java.util.Arrays;
+import leetCode.convexHullAndrew.Arr.MinMediProdTime;
+import leetCode.dynamicProgramming.stateMachineDP.Arr.replaceOneToNonDecreasing;
 
 
 // % 是求余运算符，而 / 才是求商运算符
@@ -18,11 +15,11 @@ import java.util.Arrays;
 
 class Main {
      void main(String[] args) {
-         charReplaceMatch ex = new charReplaceMatch();
+         MinMediProdTime ex = new MinMediProdTime();
         // test ex = new test();
 
 
-        boolean res = ex.matchReplacement("GyyIlTfRi548BY4GRpA207de62c6RI2J06KGVo9753EI1EkqVStcnJJbFdAsP","5vIsTfRo5y4BY4GRiA",new char[][]{{'6','x'},{'5','e'},{'i','u'},{'3','t'},{'r','1'},{'v','p'},{'3','m'},{'5','d'},{'9','u'},{'t','s'},{'2','r'},{'3','n'},{'p','f'},{'u','c'},{'x','j'},{'o','n'},{'f','t'},{'p','8'},{'v','y'},{'s','t'},{'c','0'},{'k','8'},{'7','v'},{'g','8'},{'w','z'},{'o','0'},{'9','c'},{'n','k'},{'6','v'},{'s','1'},{'q','o'},{'h','p'},{'k','t'},{'3','a'},{'2','q'},{'k','i'},{'v','8'},{'j','t'},{'t','u'},{'4','l'},{'0','3'},{'9','v'},{'a','v'},{'6','b'},{'u','b'},{'6','1'},{'b','2'},{'1','q'},{'n','d'},{'2','j'},{'u','g'},{'t','e'},{'t','q'},{'n','y'},{'e','q'},{'u','y'},{'1','a'},{'8','y'},{'g','4'},{'o','8'},{'y','h'},{'l','0'},{'k','6'},{'8','7'},{'s','o'},{'3','6'},{'r','w'},{'s','9'},{'x','i'},{'f','h'},{'5','2'},{'f','4'},{'9','t'},{'d','4'},{'s','h'},{'e','d'},{'a','h'},{'g','5'},{'f','8'},{'x','e'},{'g','q'},{'u','0'},{'s','2'},{'h','z'},{'n','w'},{'u','z'},{'h','c'},{'d','y'},{'g','y'},{'5','a'},{'6','z'},{'9','i'},{'m','h'},{'5','z'},{'b','6'},{'k','x'},{'e','h'},{'q','y'},{'l','z'},{'x','w'},{'3','k'},{'c','d'},{'4','n'},{'d','3'},{'s','l'},{'u','2'},{'a','5'},{'w','6'},{'k','a'},{'0','n'},{'z','s'},{'n','h'},{'7','b'},{'m','p'},{'a','w'},{'q','k'},{'o','2'},{'i','k'},{'f','5'},{'w','q'},{'v','7'},{'1','3'},{'a','9'},{'w','9'},{'o','c'},{'8','i'},{'7','0'},{'n','r'},{'c','h'},{'a','s'},{'x','c'},{'y','z'},{'w','s'},{'u','6'},{'t','p'},{'f','n'},{'9','7'},{'m','z'},{'4','8'},{'r','6'},{'z','e'},{'b','5'},{'u','i'},{'f','w'},{'y','4'},{'o','x'},{'l','8'},{'x','a'},{'1','s'},{'z','0'},{'2','d'},{'b','m'},{'r','h'},{'p','0'},{'k','o'},{'p','9'},{'p','6'},{'9','z'},{'g','f'},{'1','6'},{'4','9'},{'2','m'},{'c','7'},{'f','2'},{'o','j'},{'f','l'},{'p','t'},{'f','m'},{'t','v'},{'x','t'},{'0','t'},{'2','i'},{'h','r'},{'e','0'},{'z','2'},{'h','9'},{'x','h'},{'7','5'},{'8','d'},{'t','a'},{'f','k'},{'o','i'},{'3','2'},{'d','l'},{'i','2'},{'6','n'},{'q','l'},{'e','l'},{'9','4'},{'d','z'},{'i','p'},{'y','6'},{'g','6'},{'3','r'},{'0','k'},{'2','k'},{'n','m'},{'i','c'},{'t','2'},{'p','5'},{'8','n'},{'6','p'},{'p','2'},{'m','d'},{'g','e'},{'5','y'},{'c','i'},{'k','v'},{'s','6'},{'6','d'},{'t','1'},{'y','7'},{'l','v'},{'0','p'},{'r','k'},{'l','e'},{'r','p'},{'q','x'},{'9','p'},{'c','k'}});
+        long res = ex.minTime(new int[]{1,5,2,4},new int[]{5,1,4,2});
         System.out.println(res);
 
 
