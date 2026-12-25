@@ -2,6 +2,7 @@ package leetCode;
 
 import leetCode.convexHullAndrew.Arr.MinMediProdTime;
 import leetCode.dynamicProgramming.stateMachineDP.Arr.replaceOneToNonDecreasing;
+import leetCode.general.hashMap.enumerate.bulbSwitch2;
 
 
 // % 是求余运算符，而 / 才是求商运算符
@@ -13,13 +14,15 @@ import leetCode.dynamicProgramming.stateMachineDP.Arr.replaceOneToNonDecreasing;
 // ASCII a-z: 97-122
 // ASCII 0-9: 48-57
 
+// Arrays.sort(a,(p,q)->p.r-q.r); ascending
+
 class Main {
      void main(String[] args) {
-         MinMediProdTime ex = new MinMediProdTime();
+         bulbSwitch2 ex = new bulbSwitch2();
         // test ex = new test();
 
 
-        long res = ex.minTime(new int[]{1,5,2,4},new int[]{5,1,4,2});
+        long res = ex.flipLights(2,1);
         System.out.println(res);
 
 
